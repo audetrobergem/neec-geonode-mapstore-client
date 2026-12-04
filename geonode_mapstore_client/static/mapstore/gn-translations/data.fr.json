@@ -569,8 +569,16 @@
             "errorCloningTitle": "Impossible de cloner la ressource",
             "errorDeletingTitle": "Impossible de supprimer la ressource",
             "errorOperationTitle": "Erreur lors de l'exécution de l'opération",
-
-            "editFields": "Éditer les champs"
+            "editFields": "Éditer les champs",
+            "neecRecommendations": {
+                "tabTitle": "Recommandations",
+                "title": "Recommandations du CNUE",
+                "partnerAdvice": "Conseils généraux concernant la couche de données",
+                "neecRecommendation": "Recommandations du CNUE",
+                "dataUsagePermission": "Autorisation relative à l'utilisation des données",
+                "empty": "Il n'y a aucune recommandation disponible pour cette ressource.",
+                "error": "Impossible de charger les suggestions."
+            }
         },
         "resourcesCatalog": {
             "anonymous": "N'importe qui",

@@ -2419,6 +2419,13 @@
                             ]
                         },
                         {
+                            "type": "recommendations",
+                            "id": "recommendations",
+                            "labelId": "gnviewer.neecRecommendations.tabTitle",
+                            "disableIf": "{not isNeecMember(state('user'))}",
+                            "items": "{state('gnResourceSelectedLayerDataset')}"
+                        },
+                        {
                             "type": "locations",
                             "id": "locations",
                             "labelId": "gnviewer.locations",

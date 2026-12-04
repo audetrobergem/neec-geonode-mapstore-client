@@ -571,8 +571,16 @@
             "errorCloningTitle": "Cannot clone the resource",
             "errorDeletingTitle": "Cannot delete the resource",
             "errorOperationTitle": "Error occurred while performing the operation",
-
-            "editFields": "Edit Fields"
+            "editFields": "Edit Fields",
+            "neecRecommendations": {
+                "tabTitle": "Recommendations",
+                "title": "NEEC Recommendations",
+                "partnerAdvice": "General advice on the data layer",
+                "neecRecommendation": "NEEC recommendations",
+                "dataUsagePermission": "Data usage permission",
+                "empty": "No recommendations are available for this resource.",
+                "error": "Unable to load recommendations."
+            }
         },
         "resourcesCatalog": {
             "anonymous": "Anyone",

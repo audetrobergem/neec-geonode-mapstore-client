@@ -226,6 +226,13 @@ function ResourceDetailsPanel({
             ]
         },
         {
+            "type": "recommendations",
+            "id": "recommendations",
+            "labelId": "gnviewer.neecRecommendations.tabTitle",
+            "disableIf": "{get(state('gnResourceData'), 'resource_type') !== 'dataset' || not isNeecMember(state('user'))}",
+            "items": "{state('gnResourceData')}"
+        },
+        {
             "type": "locations",
             "id": "locations",
             "labelId": "gnviewer.locations",

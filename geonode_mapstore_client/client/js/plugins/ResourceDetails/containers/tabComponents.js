@@ -13,11 +13,13 @@ import DetailsData from '../components/DetailsData';
 import DetailsLinkedResources from '../components/DetailsLinkedResources';
 import DetailsSettings from '../components/DetailsSettings';
 import DetailsShare from '../components/DetailsShare';
+import DetailsNeecRecommendations from '../components/DetailsNeecRecommendations';
 import { setResourceExtent, updateResourceProperties, updateResourceExtent  } from '@js/actions/gnresource';
 import { show } from '@mapstore/framework/actions/notifications';
 import { createSelector } from 'reselect';
 
 const tabComponents = {
+    'recommendations': DetailsNeecRecommendations,
     'locations': connect( createSelector([
         state => state?.gnresource?.loadingUpdateResourceExtent
     ], (loadingUpdateResourceExtent) => ({
