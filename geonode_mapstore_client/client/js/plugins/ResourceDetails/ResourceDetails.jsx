@@ -109,11 +109,24 @@ function ResourceDetailsPanel({
                     "value": "{get(state('gnResourceData'), 'title')}"
                 },
                 {
-                    "type": "link",
-                    "labelId": "gnviewer.owner",
-                    "href": "{getOwnerProfileUrl(state('gnResourceData'))}",
-                    "value": "{getUserResourceName(context.get(state('gnResourceData'), 'owner'))}",
-                    "disableIf": "{not get(state('gnResourceData'), 'owner.username')}"
+                    "type": "text",
+                    "labelId": "gnviewer.attribution",
+                    "value": "{get(state('gnResourceData'), 'attribution')}"
+                },
+                {
+                    "type": "html",
+                    "labelId": "gnviewer.supplementalInformation",
+                    "value": "{get(state('gnResourceData'), 'supplemental_information')}"
+                },
+                {
+                    "type": "query",
+                    "labelId": "gnviewer.regions",
+                    "value": "{get(state('gnResourceData'), 'regions')}",
+                    "valueKey": "name",
+                    "pathname": "/",
+                    "queryTemplate": {
+                        "filter{regions.code.in}": "${code}"
+                    }
                 },
                 {
                     "type": "date",
@@ -132,21 +145,6 @@ function ResourceDetailsPanel({
                     "format": "YYYY-MM-DD HH:mm",
                     "labelId": "gnviewer.lastModified",
                     "value": "{get(state('gnResourceData'), 'last_updated')}"
-                },
-                {
-                    "type": "query",
-                    "labelId": "gnviewer.resourceType",
-                    "valueId": "{getResourceTypeLabelId(state('gnResourceData'))}",
-                    "pathname": "/",
-                    "query": {
-                        "f": "{get(state('gnResourceData'), 'resource_type')}"
-                    }
-                },
-                {
-                    "type": "{getDocumentSourceFieldType(state('gnResourceSelectedLayerDataset'))}",
-                    "labelId": "gnviewer.sourceType",
-                    "value": "{get(state('gnResourceData'), 'sourcetype', '').toLowerCase()}",
-                    "href": "{get(state('gnResourceData'), 'href')}"
                 },
                 {
                     "type": "query",
@@ -183,44 +181,17 @@ function ResourceDetailsPanel({
                     }
                 },
                 {
-                    "type": "query",
-                    "labelId": "gnviewer.regions",
-                    "value": "{get(state('gnResourceData'), 'regions')}",
-                    "valueKey": "name",
-                    "pathname": "/",
-                    "queryTemplate": {
-                        "filter{regions.code.in}": "${code}"
-                    }
-                },
-                {
-                    "type": "text",
-                    "labelId": "gnviewer.attribution",
-                    "value": "{get(state('gnResourceData'), 'attribution')}"
-                },
-                {
                     "type": "text",
                     "labelId": "gnviewer.language",
                     "value": "{get(state('gnResourceData'), 'language')}"
                 },
                 {
-                    "type": "html",
-                    "labelId": "gnviewer.supplementalInformation",
-                    "value": "{get(state('gnResourceData'), 'supplemental_information')}"
-                },
-                {
-                    "type": "date",
-                    "format": "YYYY-MM-DD HH:mm",
-                    "labelId": "gnviewer.temporalExtent",
-                    "value": {
-                        "start": "{get(state('gnResourceData'), 'temporal_extent_start')}",
-                        "end": "{get(state('gnResourceData'), 'temporal_extent_end')}"
-                    }
-                },
-                {
+                    "id": "viewFullMetadata",
                     "type": "link",
                     "style": "label",
                     "labelId": "gnviewer.viewFullMetadata",
                     "href": "{getMetadataDetailUrl(state('gnResourceData'))}",
+                    "target": "_blank",
                     "disableIf": "{not getMetadataDetailUrl(state('gnResourceData'))}"
                 }
             ]

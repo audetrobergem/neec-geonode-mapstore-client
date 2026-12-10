@@ -578,7 +578,8 @@
                 "dataUsagePermission": "Autorisation relative à l'utilisation des données",
                 "empty": "Il n'y a aucune recommandation disponible pour cette ressource.",
                 "error": "Impossible de charger les suggestions."
-            }
+            },
+            "viewDatasetDetail": "Consulter les détails du jeu de données"
         },
         "resourcesCatalog": {
             "anonymous": "N'importe qui",

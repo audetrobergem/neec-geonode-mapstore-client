@@ -580,7 +580,8 @@
                 "dataUsagePermission": "Data usage permission",
                 "empty": "No recommendations are available for this resource.",
                 "error": "Unable to load recommendations."
-            }
+            },
+            "viewDatasetDetail": "View the dataset details"
         },
         "resourcesCatalog": {
             "anonymous": "Anyone",

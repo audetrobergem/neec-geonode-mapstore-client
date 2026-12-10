@@ -2302,11 +2302,24 @@
                                     "value": "{get(state('gnResourceSelectedLayerDataset'), 'title')}"
                                 },
                                 {
-                                    "type": "link",
-                                    "labelId": "gnviewer.owner",
-                                    "href": "{getOwnerProfileUrl(state('gnResourceSelectedLayerDataset'))}",
-                                    "value": "{getUserResourceName(get(state('gnResourceSelectedLayerDataset'), 'owner'))}",
-                                    "disableIf": "{not get(state('gnResourceSelectedLayerDataset'), 'owner.username')}"
+                                    "type": "text",
+                                    "labelId": "gnviewer.attribution",
+                                    "value": "{get(state('gnResourceSelectedLayerDataset'), 'attribution')}"
+                                },
+                                {
+                                    "type": "html",
+                                    "labelId": "gnviewer.supplementalInformation",
+                                    "value": "{get(state('gnResourceSelectedLayerDataset'), 'supplemental_information')}"
+                                },
+                                {
+                                    "type": "query",
+                                    "labelId": "gnviewer.regions",
+                                    "value": "{get(state('gnResourceSelectedLayerDataset'), 'regions')}",
+                                    "valueKey": "name",
+                                    "pathname": "/",
+                                    "queryTemplate": {
+                                        "filter{regions.code.in}": "${code}"
+                                    }
                                 },
                                 {
                                     "type": "date",
@@ -2328,32 +2341,17 @@
                                 },
                                 {
                                     "type": "query",
-                                    "labelId": "gnviewer.resourceType",
-                                    "value": "{get(state('gnResourceSelectedLayerDataset'), 'resource_type')}",
-                                    "pathname": "/",
-                                    "query": {
-                                        "f": "{get(state('gnResourceSelectedLayerDataset'), 'resource_type')}"
-                                    }
-                                },
-                                {
-                                    "type": "{getDocumentSourceFieldType(state('gnResourceSelectedLayerDataset'))}",
-                                    "labelId": "gnviewer.sourceType",
-                                    "value": "{get(state('gnResourceSelectedLayerDataset'), 'sourcetype', '').toLowerCase()}",
-                                    "href": "{get(state('gnResourceSelectedLayerDataset'), 'href')}"
-                                },
-                                {
-                                    "type": "query",
                                     "labelId": "gnviewer.category",
                                     "value": "{get(state('gnResourceSelectedLayerDataset'), 'category.gn_description')}",
                                     "pathname": "/",
                                     "query": {
-                                        "filter{category.identifier}": "{get(state('gnResourceSelectedLayerDataset'), 'category.identifier')}"
+                                        "filter{category.identifier.in}": "{get(state('gnResourceSelectedLayerDataset'), 'category.identifier')}"
                                     }
                                 },
                                 {
                                     "type": "query",
                                     "labelId": "gnviewer.group",
-                                    "value": "{context.get(state('gnResourceData'), 'group.name')}",
+                                    "value": "{context.get(state('gnResourceSelectedLayerDataset'), 'group.name')}",
                                     "pathname": "/",
                                     "query": {
                                         "filter{group.pk.in}": "{get(state('gnResourceSelectedLayerDataset'), 'group.pk')}"
@@ -2376,44 +2374,26 @@
                                     }
                                 },
                                 {
-                                    "type": "query",
-                                    "labelId": "gnviewer.regions",
-                                    "value": "{get(state('gnResourceSelectedLayerDataset'), 'regions')}",
-                                    "valueKey": "code",
-                                    "pathname": "/",
-                                    "queryTemplate": {
-                                        "filter{regions.code.in}": "${code}"
-                                    }
-                                },
-                                {
-                                    "type": "text",
-                                    "labelId": "gnviewer.attribution",
-                                    "value": "{get(state('gnResourceSelectedLayerDataset'), 'attribution')}"
-                                },
-                                {
                                     "type": "text",
                                     "labelId": "gnviewer.language",
                                     "value": "{get(state('gnResourceSelectedLayerDataset'), 'language')}"
                                 },
                                 {
-                                    "type": "html",
-                                    "labelId": "gnviewer.supplementalInformation",
-                                    "value": "{get(state('gnResourceSelectedLayerDataset'), 'supplemental_information')}"
+                                    "id": "viewDatasetDetail",
+                                    "type": "link",
+                                    "style": "label",
+                                    "labelId": "gnviewer.viewDatasetDetail",
+                                    "href": "{getDatasetUrl(state('gnResourceSelectedLayerDataset'))}",
+                                    "target": "_blank",
+                                    "disableIf": "{not getDatasetUrl(state('gnResourceSelectedLayerDataset'))}"
                                 },
                                 {
-                                    "type": "date",
-                                    "format": "YYYY-MM-DD HH:mm",
-                                    "labelId": "gnviewer.temporalExtent",
-                                    "value": {
-                                        "start": "{get(state('gnResourceSelectedLayerDataset'), 'temporal_extent_start')}",
-                                        "end": "{get(state('gnResourceSelectedLayerDataset'), 'temporal_extent_end')}"
-                                    }
-                                },
-                                {
+                                    "id": "viewFullMetadata",
                                     "type": "link",
                                     "style": "label",
                                     "labelId": "gnviewer.viewFullMetadata",
                                     "href": "{getMetadataDetailUrl(state('gnResourceSelectedLayerDataset'))}",
+                                    "target": "_blank",
                                     "disableIf": "{not getMetadataDetailUrl(state('gnResourceSelectedLayerDataset'))}"
                                 }
                             ]
