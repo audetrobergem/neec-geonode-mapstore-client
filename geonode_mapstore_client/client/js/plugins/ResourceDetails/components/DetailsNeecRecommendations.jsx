@@ -93,7 +93,7 @@ const DetailsNeecRecommendations = ({ fields }) => {
         );
     }
 
-    const rawHtmlNeecRecommendation = recommendations[0]?.neec_recommendation || '';
+    const rawHtmlNeecRecommendation = recommendations[0]?.neec_recommendations || '';
     const cleanHtmlNeecRecommendation = DOMPurify.sanitize(rawHtmlNeecRecommendation);
     const rawHtmlDataUsagePermission = recommendations[0]?.data_usage_permission || '';
     const cleanHtmlDataUsagePermission = DOMPurify.sanitize(rawHtmlDataUsagePermission);
