@@ -2756,7 +2756,7 @@
                             {
                                 "id": "shorelineClassification",
                                 "labelId": "shorelineviewer.thematics.shorelineClassification.label",
-                                "thematicName": "shoreline_classification_bc_eccc_en"
+                                "thematicName": "shoreline_classification_bc_eccc_int"
                             },
                             {
                                 "id": "alongshoreAccess",

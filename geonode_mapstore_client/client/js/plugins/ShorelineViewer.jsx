@@ -443,7 +443,7 @@ function ShorelineViewer({
                             <div className="shoreline-viewer-body-thematics-center">
                                 <DropdownList
                                     className="shoreline-viewer-dropdown"
-                                    defaultValue={getMessageById(
+                                    value={getMessageById(
                                         messages,
                                         `shorelineviewer.thematics.${selectedThematic.id}.label`
                                     )}

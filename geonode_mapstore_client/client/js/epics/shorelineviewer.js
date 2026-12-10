@@ -356,8 +356,9 @@ export const zoomToSelectedShorelineRegionEpic = (action$, store) =>
             const state = store.getState();
             const accessToken = state.security?.user?.info?.access_token;
             const geoserverUrl = state.gnsettings?.geoserverUrl;
-            const selectedThematic = state.shorelineViewer.selectedThematic
-                ?? action.selectedRegion.thematics[0];
+            const selectedThematic = action.selectedRegion.thematics[0];
+            // const selectedThematic = state.shorelineViewer.selectedThematic
+            //    ?? action.selectedRegion.thematics[0];
 
             return Rx.Observable.of(
                 shorelineSelectedFeature(null),
