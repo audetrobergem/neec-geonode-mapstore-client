@@ -2323,19 +2323,19 @@
                                 },
                                 {
                                     "type": "date",
-                                    "format": "YYYY-MM-DD HH:mm",
+                                    "format": "YYYY-MM-DD",
                                     "labelId": "{getDateTypeLabelId(state('gnResourceSelectedLayerDataset'))}",
                                     "value": "{get(state('gnResourceSelectedLayerDataset'), 'date')}"
                                 },
                                 {
                                     "type": "date",
-                                    "format": "YYYY-MM-DD HH:mm",
+                                    "format": "YYYY-MM-DD",
                                     "labelId": "gnviewer.created",
                                     "value": "{get(state('gnResourceSelectedLayerDataset'), 'created')}"
                                 },
                                 {
                                     "type": "date",
-                                    "format": "YYYY-MM-DD HH:mm",
+                                    "format": "YYYY-MM-DD",
                                     "labelId": "gnviewer.lastModified",
                                     "value": "{get(state('gnResourceSelectedLayerDataset'), 'last_updated')}"
                                 },

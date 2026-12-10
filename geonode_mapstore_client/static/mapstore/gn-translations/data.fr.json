@@ -579,7 +579,7 @@
                 "empty": "Il n'y a aucune recommandation disponible pour cette ressource.",
                 "error": "Impossible de charger les suggestions."
             },
-            "viewDatasetDetail": "Consulter les détails du jeu de données"
+            "viewDatasetDetail": "Ouvrez le jeu de données dans un nouvel onglet"
         },
         "resourcesCatalog": {
             "anonymous": "N'importe qui",

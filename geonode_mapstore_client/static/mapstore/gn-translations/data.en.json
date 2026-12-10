@@ -581,7 +581,7 @@
                 "empty": "No recommendations are available for this resource.",
                 "error": "Unable to load recommendations."
             },
-            "viewDatasetDetail": "View the dataset details"
+            "viewDatasetDetail": "Open the dataset in a separate tab"
         },
         "resourcesCatalog": {
             "anonymous": "Anyone",

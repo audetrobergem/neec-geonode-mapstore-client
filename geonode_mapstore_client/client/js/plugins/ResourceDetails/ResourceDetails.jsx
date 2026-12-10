@@ -130,19 +130,19 @@ function ResourceDetailsPanel({
                 },
                 {
                     "type": "date",
-                    "format": "YYYY-MM-DD HH:mm",
+                    "format": "YYYY-MM-DD",
                     "labelId": "{getDateTypeLabelId(state('gnResourceData'))}",
                     "value": "{get(state('gnResourceData'), 'date')}"
                 },
                 {
                     "type": "date",
-                    "format": "YYYY-MM-DD HH:mm",
+                    "format": "YYYY-MM-DD",
                     "labelId": "gnviewer.created",
                     "value": "{get(state('gnResourceData'), 'created')}"
                 },
                 {
                     "type": "date",
-                    "format": "YYYY-MM-DD HH:mm",
+                    "format": "YYYY-MM-DD",
                     "labelId": "gnviewer.lastModified",
                     "value": "{get(state('gnResourceData'), 'last_updated')}"
                 },
